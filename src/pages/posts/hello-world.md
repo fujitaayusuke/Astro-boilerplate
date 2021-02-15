@@ -1,8 +1,8 @@
 ---
 layout: '@/layouts/BlogPost.astro'
-title: Hello
+title: Hello first post
 description: First post description
-date: 2020-02-02T00:00:00Z
+publishDate: 2020-02-02T00:00:00Z
 ---
 
 # title hello
